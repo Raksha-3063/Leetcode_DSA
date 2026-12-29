@@ -165,6 +165,7 @@ Problems are automatically updated whenever an accepted submission is made on Le
 | [0349-intersection-of-two-arrays](https://github.com/Raksha-3063/Leetcode_DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/Raksha-3063/Leetcode_DSA/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/Raksha-3063/Leetcode_DSA/tree/master/0643-maximum-average-subarray-i) |
+| [0704-binary-search](https://github.com/Raksha-3063/Leetcode_DSA/tree/master/0704-binary-search) |
 | [0904-fruit-into-baskets](https://github.com/Raksha-3063/Leetcode_DSA/tree/master/0904-fruit-into-baskets) |
 | [0912-sort-an-array](https://github.com/Raksha-3063/Leetcode_DSA/tree/master/0912-sort-an-array) |
 | [0930-binary-subarrays-with-sum](https://github.com/Raksha-3063/Leetcode_DSA/tree/master/0930-binary-subarrays-with-sum) |
@@ -192,6 +193,7 @@ Problems are automatically updated whenever an accepted submission is made on Le
 | [0209-minimum-size-subarray-sum](https://github.com/Raksha-3063/Leetcode_DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Raksha-3063/Leetcode_DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Raksha-3063/Leetcode_DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0704-binary-search](https://github.com/Raksha-3063/Leetcode_DSA/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/Raksha-3063/Leetcode_DSA/tree/master/1004-max-consecutive-ones-iii) |
 ## Sorting
 |  |
